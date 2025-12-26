@@ -138,7 +138,7 @@
 		icon_state = "door0"
 	return
 
-/obj/machinery/door/proc/animate(animation)
+/obj/machinery/door/proc/animate_door(animation)
 	switch(animation)
 		if("opening")
 			if(p_open)
